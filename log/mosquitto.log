@@ -1,0 +1,131 @@
+1796916158: mosquitto version 2.1.4 starting
+1796916158: Config loaded from /mosquitto/config/mosquitto.conf.
+1796916158: Bridge support available.
+1796916158: Persistence support available.
+1796916158: TLS support available.
+1796916158: TLS-PSK support available.
+1796916158: Websockets support available.
+1796916158: password-file: Error: Unable to open pwfile "/mosquitto/config/pwfile".
+1796916158: mosquitto version 2.1.4 terminating
+1796916158: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796916197: mosquitto version 2.1.4 starting
+1796916197: Config loaded from /mosquitto/config/mosquitto.conf.
+1796916197: Bridge support available.
+1796916197: Persistence support available.
+1796916197: TLS support available.
+1796916197: TLS-PSK support available.
+1796916197: Websockets support available.
+1796916197: password-file: Error: Unable to open pwfile "/mosquitto/config/pwfile".
+1796916197: mosquitto version 2.1.4 terminating
+1796916197: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796916248: mosquitto version 2.1.4 starting
+1796916248: Config loaded from /mosquitto/config/mosquitto.conf.
+1796916248: Bridge support available.
+1796916248: Persistence support available.
+1796916248: TLS support available.
+1796916248: TLS-PSK support available.
+1796916248: Websockets support available.
+1796916248: Warning: File /mosquitto/config/pwfile has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/pwfile`.
+
+1796916248: Warning: File /mosquitto/config/pwfile owner is not mosquitto. Future versions will refuse to load this file.To fix this, use `chown mosquitto /mosquitto/config/pwfile`.
+
+1796916248: Warning: File /mosquitto/config/pwfile group is not mosquitto. Future versions will refuse to load this file.
+
+1796916248: Plugin builtin-security has registered to receive 'basic-auth' events.
+1796916248: Opening ipv4 listen socket on port 1883.
+1796916248: Opening ipv6 listen socket on port 1883.
+1796916248: Opening ipv4 listen socket on port 9001.
+1796916248: Opening ipv6 listen socket on port 9001.
+1796916248: mosquitto version 2.1.4 running
+1796916249: New connection from 10.4.1.1:43634 on port 1883.
+1796916249: Client 10.4.1.1 [10.4.1.1:43634] disconnected: connection closed by client.
+1796916250: New connection from 172.16.20.229:43924 on port 1883.
+1796916250: New client connected from 172.16.20.229:43924 as auto-FF27A61F-98F5-A31A-21C4-DB5A7B3DB989 (p4, c1, k60).
+1796916347: New connection from 172.16.20.168:20404 on port 1883.
+1796916347: New client connected from 172.16.20.168:20404 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796916605: Client eb056100_ESP8266_DHT11 [172.16.20.168:20404] disconnected: connection closed by client.
+1796918049: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796918263: New connection from 172.16.20.168:21420 on port 1883.
+1796918263: New client connected from 172.16.20.168:21420 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796918278: Client eb056100_ESP8266_DHT11 [172.16.20.168:21420] disconnected: connection closed by client.
+1796918623: New connection from 172.16.20.168:28866 on port 1883.
+1796918623: New client connected from 172.16.20.168:28866 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796918639: Client eb056100_ESP8266_DHT11 [172.16.20.168:28866] disconnected: connection closed by client.
+1796919411: New connection from 172.16.20.168:1673 on port 1883.
+1796919411: New client connected from 172.16.20.168:1673 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796919458: Client eb056100_ESP8266_DHT11 [172.16.20.168:1673] disconnected: connection closed by client.
+1796919458: New connection from 172.16.20.168:1422 on port 1883.
+1796919458: New client connected from 172.16.20.168:1422 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796919474: Client eb056100_ESP8266_DHT11 [172.16.20.168:1422] disconnected: connection closed by client.
+1796919850: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796920101: New connection from 172.16.20.168:9366 on port 1883.
+1796920101: New client connected from 172.16.20.168:9366 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796920268: Client eb056100_ESP8266_DHT11 [172.16.20.168:9366] disconnected: connection closed by client.
+1796920268: New connection from 172.16.20.168:9638 on port 1883.
+1796920268: New client connected from 172.16.20.168:9638 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796920350: Client eb056100_ESP8266_DHT11 [172.16.20.168:9638] disconnected: connection closed by client.
+1796920350: New connection from 172.16.20.168:16614 on port 1883.
+1796920350: New client connected from 172.16.20.168:16614 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796920410: Client eb056100_ESP8266_DHT11 [172.16.20.168:16614] disconnected: connection closed by client.
+1796920411: New connection from 172.16.20.168:4500 on port 1883.
+1796920411: New client connected from 172.16.20.168:4500 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796920436: Client eb056100_ESP8266_DHT11 [172.16.20.168:4500] disconnected: connection closed by client.
+1796920437: New connection from 172.16.20.168:12258 on port 1883.
+1796920437: New client connected from 172.16.20.168:12258 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796920544: Client eb056100_ESP8266_DHT11 [172.16.20.168:12258] disconnected: connection closed by client.
+1796920544: New connection from 172.16.20.168:21938 on port 1883.
+1796920544: New client connected from 172.16.20.168:21938 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796920618: Client eb056100_ESP8266_DHT11 [172.16.20.168:21938] disconnected: connection closed by client.
+1796920618: New connection from 172.16.20.168:22080 on port 1883.
+1796920618: New client connected from 172.16.20.168:22080 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796920642: Client eb056100_ESP8266_DHT11 [172.16.20.168:22080] disconnected: connection closed by client.
+1796920642: New connection from 172.16.20.168:12693 on port 1883.
+1796920642: New client connected from 172.16.20.168:12693 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796920749: Client eb056100_ESP8266_DHT11 [172.16.20.168:12693] disconnected: connection closed by client.
+1796920750: New connection from 172.16.20.168:32159 on port 1883.
+1796920750: New client connected from 172.16.20.168:32159 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796920846: Client eb056100_ESP8266_DHT11 [172.16.20.168:32159] disconnected: connection closed by client.
+1796920847: New connection from 172.16.20.168:21860 on port 1883.
+1796920847: New client connected from 172.16.20.168:21860 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796921024: Client eb056100_ESP8266_DHT11 [172.16.20.168:21860] disconnected: connection closed by client.
+1796921025: New connection from 172.16.20.168:2663 on port 1883.
+1796921025: New client connected from 172.16.20.168:2663 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796921277: Client eb056100_ESP8266_DHT11 [172.16.20.168:2663] disconnected: connection closed by client.
+1796921278: New connection from 172.16.20.168:18458 on port 1883.
+1796921278: New client connected from 172.16.20.168:18458 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796921651: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796921746: Client eb056100_ESP8266_DHT11 [172.16.20.168:18458] disconnected: connection closed by client.
+1796922099: New connection from 172.16.20.193:26034 on port 1883.
+1796922099: New client connected from 172.16.20.193:26034 as a1046100_ESP8266_DHT11 (p4, c1, k0).
+1796922107: Client a1046100_ESP8266_DHT11 [172.16.20.193:26034] disconnected: connection closed by client.
+1796922127: New connection from 172.16.20.168:29336 on port 1883.
+1796922127: New client connected from 172.16.20.168:29336 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796922200: Client eb056100_ESP8266_DHT11 [172.16.20.168:29336] disconnected: connection closed by client.
+1796922449: New connection from 172.16.20.168:3974 on port 1883.
+1796922449: New client connected from 172.16.20.168:3974 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796922497: Client eb056100_ESP8266_DHT11 [172.16.20.168:3974] disconnected: connection closed by client.
+1796922497: New connection from 172.16.20.168:12209 on port 1883.
+1796922497: New client connected from 172.16.20.168:12209 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796922596: Client eb056100_ESP8266_DHT11 [172.16.20.168:12209] disconnected: connection closed by client.
+1796922637: New connection from 172.16.20.168:1399 on port 1883.
+1796922638: New client connected from 172.16.20.168:1399 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796922672: New connection from 172.16.20.168:14851 on port 1883.
+1796922672: Client eb056100_ESP8266_DHT11 [172.16.20.168:1399] disconnected: session taken over.
+1796922672: New client connected from 172.16.20.168:14851 as eb056100_ESP8266_DHT11 (p4, c1, k0).
+1796922839: Client eb056100_ESP8266_DHT11 [172.16.20.168:14851] disconnected: connection closed by client.
+1796923452: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796923885: mosquitto version 2.1.4 terminating
+1796923885: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796923885: Error saving in-memory database, unable to open /mosquitto/data//mosquitto.db.new for writing, error Permission denied
+1796923948: mosquitto version 2.1.4 starting
+1796923948: Config loaded from /mosquitto/config/mosquitto.conf.
+1796923948: Bridge support available.
+1796923948: Persistence support available.
+1796923948: TLS support available.
+1796923948: TLS-PSK support available.
+1796923948: Websockets support available.
+1796923948: password-file: Error: Unable to open pwfile "/mosquitto/config/pwfile".
+1796923948: mosquitto version 2.1.4 terminating
+1796923948: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1796923948: Error saving in-memory database, unable to open /mosquitto/data//mosquitto.db.new for writing, error Permission denied
