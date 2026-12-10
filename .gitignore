@@ -1,0 +1,9 @@
+# .gitignore file
+# specific to this repo....
+
+config/pwfile
+data/mosquitto.db
+log/mosquitto.log
+
+# Always this one!
+.DS_Store
