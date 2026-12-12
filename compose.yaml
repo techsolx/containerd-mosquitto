@@ -2,13 +2,16 @@ services:
   mosquitto:
     image: eclipse-mosquitto:latest
     container_name: mosquitto
-    user: ${UID:-1000}:${GID:-1000}
-    volumes:
-      - ./config:/mosquitto/config
-      - ./data:/mosquitto/data
-      - ./log:/mosquitto/log
+    user: ${UID:-1883}:${GID:-1883} # mosquitto UID/GID
+
     ports:
-      - 1883:1883
-      - 9883:9883
-    stdin_open: true 
-    tty: true
+      - 1883:1883 #MQTT
+#      - 8883:8883 #MQTTS
+      - 9001:9001 #WebSockits
+
+    volumes:
+      - ./mosquitto/config:/mosquitto/config
+      - ./mosquitto/data:/mosquitto/data
+      - ./mosquitto/log:/mosquitto/log
+
+    restart: on-failure:3
