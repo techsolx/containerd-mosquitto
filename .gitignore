@@ -1,7 +1,7 @@
 # .gitignore file
 # specific to this repo....
 
-config/pwfile
+config/password_file
 data/mosquitto.db
 log/mosquitto.log
 
