@@ -2,7 +2,6 @@ services:
   mosquitto:
     image: eclipse-mosquitto:latest
     container_name: mosquitto
-    user: ${UID:-1883}:${GID:-1883} # mosquitto UID/GID
 
     ports:
       - 1883:1883 #MQTT
@@ -14,4 +13,4 @@ services:
       - ./mosquitto/data:/mosquitto/data
       - ./mosquitto/log:/mosquitto/log
 
-    restart: on-failure:3
+    restart: on-failure:3 # if it fails after 3 tries, I need to know.
