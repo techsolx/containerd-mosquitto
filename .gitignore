@@ -1,9 +1,9 @@
 # .gitignore file
 # specific to this repo....
 
-config/password_file
-data/mosquitto.db
-log/mosquitto.log
+mosquitto/config/password_file
+mosquitto/data/mosquitto.db
+mosquitto/log/mosquitto.log
 
 # Always this one!
 .DS_Store
