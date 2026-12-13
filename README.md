@@ -93,7 +93,7 @@ The more I look the more I am a fan of semver...
 * **John MacTavish** - *Initial work* -
 [TechSolX](https://github.com/techsolx)
 
-See also the list of [contributors](https://github.com/techsolx/containerd-mosquitto/graphs/contributors)) who participated in this project.
+See also the list of [contributors](https://github.com/techsolx/containerd-mosquitto/graphs/contributors) who participated in this project.
 
 ## License
 
