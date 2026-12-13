@@ -11,7 +11,8 @@ working_dir="mosquitto"
 target_dirs="config data log"
 log_file="mosquitto.log"
 db_file="mosquitto.db"
-target_files="log/$log_file data/$db_file"
+pass_file="password_file"
+target_files="log/$log_file data/$db_file config/$pass_file"
 
 # make directories if they don't exist
 # this helps with testing the script
